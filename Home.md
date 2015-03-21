@@ -1,4 +1,3 @@
-Welcome to the ILog wiki!
 基于现有的日志打印框架，我们封装了一套公有的日志打印方案，要求所有获取日志Logger的地方，统一采用新的方案
 使用样例如下
 private static final ILog   StaticLog = LogFactory.getLog(LogRequestFilter.class);
